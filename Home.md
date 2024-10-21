@@ -1,0 +1,19 @@
+Welcome to the Game wiki!
+Lola
+Finalists
+Zainab 
+Zuri
+Toye
+Nova
+Molly
+Mark
+God
+Jesus 
+Skylar
+Elfy
+Niger
+Niova
+Lola
+Suzie
+Aja
+Noam 
